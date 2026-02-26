@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "dr-calm-stress-relief"
+version = "0.1.0"
+description = "AI-powered stress relief therapy agent using Vision Agents"
+requires-python = ">=3.12"
+dependencies = [
+    "python-dotenv>=1.0.0",
+    "vision-agents[deepgram,elevenlabs,gemini,getstream]>=0.3.0",
+    "numpy>=1.24.0",
+    "pydantic>=2.0.0",
+    "scipy>=1.11.0",
+    "certifi>=2023.7.22",
+    "getstream>=1.1.0",
+    "fastapi>=0.100.0",
+    "uvicorn>=0.23.0",
+]
+
+[project.optional-dependencies]
+video = [
+    "opencv-python>=4.8.0",
+    "mediapipe>=0.10.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/getstream/vision-agents"
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
+include = [
+    "*.py",
+    "therapist.md",
+    ".env.example",
+]

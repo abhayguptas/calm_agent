@@ -1,0 +1,56 @@
+{
+  "session_id": "session-unknown",
+  "start_time": 1772016009.341974,
+  "end_time": 1772016235.285867,
+  "duration_seconds": 225.94389295578003,
+  "mood_samples": [
+    {
+      "timestamp": 1772016083.7020302,
+      "stress_level": 8,
+      "notes": "User seems tense and preoccupied.",
+      "context": "not feeling good and focus due to tension related to the career future and things"
+    },
+    {
+      "timestamp": 1772016122.061435,
+      "stress_level": 8,
+      "notes": "User feeling significant stress due to financial loss.",
+      "context": "Lost money in stock market"
+    },
+    {
+      "timestamp": 1772016140.9764,
+      "stress_level": 8,
+      "notes": "User seems distressed and unfocused due to significant financial worries.",
+      "context": "Financial loss in stock market, career and future concerns"
+    }
+  ],
+  "exercises": [
+    {
+      "exercise_type": "Box Breathing",
+      "start_time": 1772016128.1713831,
+      "end_time": 1772016188.1713831,
+      "duration_seconds": 60.0,
+      "effectiveness_rating": 7,
+      "notes": "Guided box breathing for 1 minute. User reported feeling 'good'."
+    }
+  ],
+  "initial_stress": 8,
+  "final_stress": 8,
+  "stress_reduction": 0,
+  "peak_stress": 8,
+  "lowest_stress": 5,
+  "conversation_turns": 0,
+  "key_topics": [
+    "Career and Future Stress",
+    "Financial stress due to stock market loss",
+    "Career and Future Anxiety",
+    "Financial Stress and Loss"
+  ],
+  "insights": "Your stress level remained steady. This is a good baseline for future sessions. You completed 1 exercises: 1 Box Breathing.",
+  "recommendations": [
+    "Consider scheduling regular sessions (2-3x per week) for more consistent stress management.",
+    "Aim for 10-15 minute sessions for better therapeutic benefit."
+  ],
+  "user_name": "Abhay",
+  "lifestyle_plan": "Incorporate 5-10 minutes of mindfulness daily, focusing on present-moment awareness to reduce anxiety about the future. Ensure consistent sleep hygiene to improve focus and emotional regulation amidst financial worries.",
+  "improvement_plan": "Continue practicing 'Box Breathing' daily to manage acute stress. Explore basic financial planning resources to regain a sense of control over future concerns."
+}

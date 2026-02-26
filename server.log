@@ -1,0 +1,42 @@
+2026-02-24 15:26:49,696 - __main__ - INFO - ✓ Vision Agents framework imported successfully
+2026-02-24 15:26:49,699 - __main__ - INFO - ✓ Agent implementation imported
+2026-02-24 15:26:49,699 - __main__ - INFO - ================================================================================
+2026-02-24 15:26:49,699 - __main__ - INFO - 🧘 DR. CALM - STRESS RELIEF AGENT WITH VISION AGENTS
+2026-02-24 15:26:49,699 - __main__ - INFO - ================================================================================
+2026-02-24 15:26:49,699 - __main__ - INFO - 
+
+2026-02-24 15:26:49,699 - __main__ - INFO - 📡 Starting Vision Agents frameworkRunner...
+2026-02-24 15:26:49,699 - __main__ - INFO -    Mode: REAL video/audio calls with Gemini LLM
+2026-02-24 15:26:49,699 - __main__ - INFO -    Features:
+2026-02-24 15:26:49,699 - __main__ - INFO -      • Real-time video/audio streams via Stream SDK
+2026-02-24 15:26:49,699 - __main__ - INFO -      • Gemini Realtime LLM for conversational AI
+2026-02-24 15:26:49,699 - __main__ - INFO -      • Deepgram STT + ElevenLabs TTS
+2026-02-24 15:26:49,699 - __main__ - INFO -      • MediaPipe facial stress analysis (optional)
+2026-02-24 15:26:49,699 - __main__ - INFO -      • Automatic WebRTC call management
+2026-02-24 15:26:49,699 - __main__ - INFO - 
+
+2026-02-24 15:26:49,699 - __main__ - INFO - ✓ Agent launcher created
+2026-02-24 15:26:49,699 - __main__ - INFO - ✓ Vision Agents Runner starting HTTP server on port 8080...
+2026-02-24 15:26:49,699 - __main__ - INFO - 
+
+[97m15:26:49.715 | INFO     | Started server process [10314][0m
+[97m15:26:49.715 | INFO     | Waiting for application startup.[0m
+[97m15:26:49.715 | INFO     | Creating agent...[0m
+2026-02-24 15:26:49,715 - agent - INFO - Creating Dr. Calm agent...
+2026-02-24 15:26:49,715 - agent - INFO - ✓ All required API keys present
+2026-02-24 15:26:49,741 - agent - INFO - ✓ Stream Edge initialized
+2026-02-24 15:26:49,772 - agent - INFO - ✓ Gemini Realtime LLM configured (fps=2)
+2026-02-24 15:26:49,782 - agent - INFO - ✓ Deepgram STT configured (eager turn detection)
+2026-02-24 15:26:49,792 - agent - INFO - ✓ ElevenLabs TTS configured
+2026-02-24 15:26:49,794 - agent - INFO - ✓ Therapist instructions loaded from MD file
+[33m15:26:49.794 | WARNING  | [Agent: stress-relief-agent] | Realtime mode detected: STT and TTS services will be ignored. The Realtime model handles both speech-to-text and text-to-speech internally.[0m
+[33m15:26:49.794 | WARNING  | [Agent: stress-relief-agent] | Realtime mode detected: STT, TTS and Turn Detection services will be ignored. The Realtime model handles both speech-to-text, text-to-speech and turn detection internally.[0m
+2026-02-24 15:26:49,795 - agent - INFO - ✓ Dr. Calm agent created successfully and ready for calls
+[97m15:26:49.795 | INFO     | Warming up agent components...[0m
+[97m15:26:49.857 | INFO     | Agent warmup completed[0m
+[97m15:26:49.857 | INFO     | [Agent: stress-relief-agent] | 🤖 Stopping the agent[0m
+[97m15:26:49.857 | INFO     | [Agent: stress-relief-agent] | 🤖 Agent stopped[0m
+[97m15:26:49.857 | INFO     | Application startup complete.[0m
+[31m15:26:49.857 | ERROR    | [Errno 48] error while attempting to bind on address ('127.0.0.1', 8000): address already in use[0m
+[97m15:26:49.857 | INFO     | Waiting for application shutdown.[0m
+[97m15:26:49.857 | INFO     | Application shutdown complete.[0m
